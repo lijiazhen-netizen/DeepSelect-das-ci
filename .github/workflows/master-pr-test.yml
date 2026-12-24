@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   test:
+    name: DeepSelect-CI-PR
     if: >-
       github.event.label.name == 'ready hcu' &&
       contains(github.event.pull_request.labels.*.name, 'ready hcu')
